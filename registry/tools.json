@@ -1,0 +1,119 @@
+{
+  "tools": {
+    "jdk": {
+      "name": "OpenJDK",
+      "category": "language",
+      "description": "Java Development Kit (Eclipse Temurin)",
+      "versions": {
+        "21": {
+          "version": "21.0.4+7",
+          "url_template": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jdk_{arch}_{platform}_hotspot_21.0.4_7.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": "bin"
+        },
+        "17": {
+          "version": "17.0.12+7",
+          "url_template": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jdk_{arch}_{platform}_hotspot_17.0.12_7.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": "bin"
+        }
+      }
+    },
+    "python": {
+      "name": "Python",
+      "category": "language",
+      "description": "Python programming language (standalone build)",
+      "versions": {
+        "3.12": {
+          "version": "3.12.7",
+          "url_template": "https://github.com/indygreg/python-build-standalone/releases/download/20241002/cpython-3.12.7+20241002-{arch}-pc-{platform}-install_only_stripped.tar.gz",
+          "ext": {"windows": "tar.gz", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": ""
+        },
+        "3.11": {
+          "version": "3.11.10",
+          "url_template": "https://github.com/indygreg/python-build-standalone/releases/download/20241002/cpython-3.11.10+20241002-{arch}-pc-{platform}-install_only_stripped.tar.gz",
+          "ext": {"windows": "tar.gz", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": ""
+        }
+      }
+    },
+    "nodejs": {
+      "name": "Node.js",
+      "category": "language",
+      "description": "Node.js JavaScript runtime",
+      "versions": {
+        "20": {
+          "version": "20.18.0",
+          "url_template": "https://nodejs.org/dist/v20.18.0/node-v20.18.0-{platform}-{arch}.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": ""
+        },
+        "18": {
+          "version": "18.20.4",
+          "url_template": "https://nodejs.org/dist/v18.20.4/node-v18.20.4-{platform}-{arch}.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": ""
+        }
+      }
+    },
+    "go": {
+      "name": "Go",
+      "category": "language",
+      "description": "Go programming language",
+      "versions": {
+        "1.22": {
+          "version": "1.22.8",
+          "url_template": "https://go.dev/dl/go1.22.8.{platform}-{arch}.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": "bin"
+        },
+        "1.21": {
+          "version": "1.21.13",
+          "url_template": "https://go.dev/dl/go1.21.13.{platform}-{arch}.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": "bin"
+        }
+      }
+    },
+    "maven": {
+      "name": "Apache Maven",
+      "category": "build",
+      "description": "Apache Maven build tool for Java",
+      "versions": {
+        "3.9": {
+          "version": "3.9.9",
+          "url_template": "https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.{ext}",
+          "ext": {"windows": "zip", "linux": "tar.gz", "darwin": "tar.gz"},
+          "bin_path": "bin"
+        }
+      }
+    },
+    "gradle": {
+      "name": "Gradle",
+      "category": "build",
+      "description": "Gradle build automation tool",
+      "versions": {
+        "8.5": {
+          "version": "8.5",
+          "url_template": "https://services.gradle.org/distributions/gradle-8.5-bin.zip",
+          "ext": {"windows": "zip", "linux": "zip", "darwin": "zip"},
+          "bin_path": "bin"
+        }
+      }
+    },
+    "git": {
+      "name": "Git",
+      "category": "vcs",
+      "description": "Git distributed version control system",
+      "versions": {
+        "2.43": {
+          "version": "2.43.0",
+          "url_template": "https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/MinGit-2.43.0-64-bit.zip",
+          "ext": {"windows": "zip"},
+          "bin_path": "cmd"
+        }
+      }
+    }
+  }
+}
